@@ -1,0 +1,8 @@
+{
+  "name": "demo-semantic-versioning",
+  "version": "2.2.1",
+  "description": "Práctica de Semantic Versioning hello everyone - AUY1102",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
