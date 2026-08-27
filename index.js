@@ -1,8 +1,8 @@
-function saludar(nombre) {
+function saludar({nombre, idioma}) {
     if (!nombre) {
         return 'Hola, desconocido!';
     }
-  return `Hola, ${nombre}!`;
+  return `Hola, ${nombre}, tu idioma es: ${idioma}!`;
 }
 
 function despedir(nombre){
