@@ -1,5 +1,6 @@
 function saludar(nombre) {
-  return `Hola, ${nombre}!`;
+    if (!nombre)
+  return `Hola, desconocido!`;
 }
 
 console.log(saludar("estudiante"));
